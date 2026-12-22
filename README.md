@@ -1,3 +1,5 @@
+# NO LONGER SUPPORTED, CHECK https://github.com/userunknown358/youtubelocalproxy-v15
+
 # YouTube ReVanced for Android 5.0-6.0
 ReVanced Extended fork for YouTube 15.33.34.  **THIS IS JUST A TEST**
 A fork of inotia00's [ReVanced Extended](https://github.com/inotia00/revanced-patches) (RVX) Patches.
